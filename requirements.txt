@@ -1,5 +1,5 @@
 fastapi==0.165.2
-uvicorn[standard]==0.34.0
+uvicorn[standard]==0.55.0
 sqlalchemy[asyncio]==2.1.10
 aiosqlite==0.22.1
 playwright==1.64.1
